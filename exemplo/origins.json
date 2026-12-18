@@ -1,0 +1,40 @@
+{
+  "entries": [
+    {
+      "origin": "Ecuador Nacional",
+      "cacao": 70,
+      "aroma": 9,
+      "acidity": 6,
+      "bitterness": 5,
+      "astringency": 3,
+      "finish": 9
+    },
+    {
+      "origin": "Madagascar Sambirano",
+      "cacao": 72,
+      "aroma": 8,
+      "acidity": 9,
+      "bitterness": 4,
+      "astringency": 2,
+      "finish": 8
+    },
+    {
+      "origin": "Ghana Forastero",
+      "cacao": 75,
+      "aroma": 7,
+      "acidity": 3,
+      "bitterness": 7,
+      "astringency": 5,
+      "finish": 7
+    },
+    {
+      "origin": "Venezuela Chuao",
+      "cacao": 68,
+      "aroma": 10,
+      "acidity": 5,
+      "bitterness": 4,
+      "astringency": 2,
+      "finish": 10
+    }
+  ]
+}
